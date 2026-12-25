@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" fill="none">
+  <title>Gradient descent on a quadratic function</title>
+  <style>
+    /* Trace the path from its outer end to its minimum, pausing at each iterate. */
+    @media (prefers-reduced-motion: no-preference) {
+      #still:not(:target) { animation: steps-to-minimum 5s ease-in-out -.45s infinite; }
+      @keyframes steps-to-minimum {
+        0%       { stroke-dashoffset: -99.9; opacity: 0; }
+        5%       { stroke-dashoffset: -99.9; opacity: 1; }
+        26%      { stroke-dashoffset: -57.8; }
+        42%      { stroke-dashoffset: -32.3; }
+        54%      { stroke-dashoffset: -17.3; }
+        64%      { stroke-dashoffset: -8.3; }
+        72%      { stroke-dashoffset: -2.7; }
+        79%, 93% { stroke-dashoffset: 0; opacity: 1; }
+        100%     { stroke-dashoffset: 0; opacity: 0; }
+      }
+    }
+  </style>
+  <!-- Match the screen's perspective in the coordinate system of mathematics-ai.png. -->
+  <g transform="matrix(1 -.026 .224 1 185 881)">
+    <g transform="rotate(-21)" stroke-width="2.5">
+      <ellipse rx="83" ry="41.5" fill="#def2ff" stroke="#3896e4"/>
+      <ellipse rx="66" ry="33" fill="#afe3ff" stroke="#157ccd"/>
+      <ellipse rx="49" ry="24.5" fill="#74ddeb" stroke="#058ebc"/>
+      <ellipse rx="32" ry="16" fill="#36d2cc" stroke="#04899c"/>
+      <ellipse rx="15" ry="7.5" fill="#0cada8" stroke="#047c8d"/>
+    </g>
+    <defs>
+      <path id="path" d="M0 0 -2 7 -10 -6 -6 18 -27 -17 -15 51 -76 -46" pathLength="100"/>
+    </defs>
+    <use href="#path" stroke="#12376e" stroke-width="3" stroke-dasharray="1.6 1.6" opacity=".55"/>
+    <g fill="#12376e" stroke="white" stroke-width="2">
+      <circle cx="-76" cy="-46" r="5.5"/>
+      <circle cx="-15" cy="51" r="5"/>
+      <circle cx="-27" cy="-17" r="4.5"/>
+      <circle cx="-6" cy="18" r="4"/>
+    </g>
+    <g id="still" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#path" stroke="#12376e" stroke-width="4" stroke-dasharray="100 100"/>
+      <use href="#path" stroke="white" stroke-width="18" stroke-dasharray="0 200"/>
+      <use href="#path" stroke="#ff5837" stroke-width="13" stroke-dasharray="0 200"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 104">
+<g stroke="#68acd6" stroke-width="1.4" fill="none">
+<path d="M14 28L51 16M14 28L51 40M14 28L51 64M14 28L51 88"/>
+<path d="M14 52L51 16M14 52L51 40M14 52L51 64M14 52L51 88"/>
+<path d="M14 76L51 16M14 76L51 40M14 76L51 64M14 76L51 88"/>
+<path d="M51 16L88 16M51 16L88 40M51 16L88 64M51 16L88 88"/>
+<path d="M51 40L88 16M51 40L88 40M51 40L88 64M51 40L88 88"/>
+<path d="M51 64L88 16M51 64L88 40M51 64L88 64M51 64L88 88"/>
+<path d="M51 88L88 16M51 88L88 40M51 88L88 64M51 88L88 88"/>
+<path d="M88 16L125 40M88 16L125 64"/>
+<path d="M88 40L125 40M88 40L125 64"/>
+<path d="M88 64L125 40M88 64L125 64"/>
+<path d="M88 88L125 40M88 88L125 64"/>
+</g>
+<g stroke="white" stroke-width="1.75">
+<circle cx="14" cy="28" r="7.5" fill="#1688d7"/>
+<circle cx="14" cy="52" r="7.5" fill="#1688d7"/>
+<circle cx="14" cy="76" r="7.5" fill="#1688d7"/>
+<circle cx="51" cy="16" r="7.5" fill="#23c0ce"/>
+<circle cx="51" cy="40" r="7.5" fill="#23c0ce"/>
+<circle cx="51" cy="64" r="7.5" fill="#23c0ce"/>
+<circle cx="51" cy="88" r="7.5" fill="#23c0ce"/>
+<circle cx="88" cy="16" r="7.5" fill="#147bca"/>
+<circle cx="88" cy="40" r="7.5" fill="#147bca"/>
+<circle cx="88" cy="64" r="7.5" fill="#147bca"/>
+<circle cx="88" cy="88" r="7.5" fill="#147bca"/>
+<circle cx="125" cy="40" r="7.5" fill="#ff8661"/>
+<circle cx="125" cy="64" r="7.5" fill="#ff8661"/>
+</g>
+</svg>

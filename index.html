@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruchi Guo, School of Mathematics, Sichuan University. Research in finite elements, scientific machine learning for inverse problems and optimization.">
+  <title>Ruchi Guo | Computational Mathematics</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261225-22">
+  <script defer src="main.js?v=20261225-8"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <defs>
+      <clipPath id="curve" clipPathUnits="objectBoundingBox">
+        <path d="M.18 0H1V1H.087C-.032 .789 -.02 .595 .073 .36Q.126 .15 .18 0Z"/>
+      </clipPath>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4.5" width="20" height="15" rx="2.3"/><path d="m3 6 9 7 9-7"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M3 12h18m-7-7 7 7-7 7"/>
+      </symbol>
+      <symbol id="external" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13"/>
+      </symbol>
+      <symbol id="book" viewBox="0 0 24 24">
+        <path d="M12 6Q7.5 3 2 5v14q5.5-2 10 1 4.5-3 10-1V5q-5.5-2-10 1v14"/>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V5a2 2 0 0 1 2-2h11v1"/>
+      </symbol>
+    </defs>
+  </svg>
+  <header class="header">
+    <div class="header-bar wrap">
+      <a href="#home" class="brand"><img width="49" height="44" src="assets/mark.svg" alt="">Ruchi Guo</a>
+      <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#grants">Grants</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#contact" class="button contact-link"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Contact</a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow">Computational Mathematics</p>
+        <h1 id="name">Ruchi Guo</h1>
+        <p class="affiliation">School of Mathematics, Sichuan&nbsp;University</p>
+        <p class="summary">I develop numerical methods for partial differential equations and the related inverse problems and imaging problems, including finite element methods, machine learning methods, and optimization algorithms.</p>
+        <div class="actions">
+          <a class="button primary" href="#research">Explore Research<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button" href="#publications"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Publications</a>
+        </div>
+      </div>
+      <div class="scene">
+        <div class="scene-art">
+          <img src="assets/mathematics-ai.png" width="1254" height="1254" fetchpriority="high" alt="A whiteboard shows a finite element surface and a neural network. On the desk, a laptop illustrates gradient descent toward a minimum.">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/optimization/laptop.svg#still">
+            <img src="assets/optimization/laptop.svg" width="1254" height="1254" alt="">
+          </picture>
+          <a class="plot-link surface" href="#area-finite-elements" aria-label="Finite Element Methods"></a>
+          <a class="plot-link network" href="#area-learning" aria-label="Scientific Machine Learning"></a>
+          <a class="plot-link laptop" href="#area-optimization" aria-label="Optimization"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="research section" id="research" aria-labelledby="research-heading">
+      <div class="wrap">
+        <h2 id="research-heading">Research Areas</h2>
+        <div class="topics">
+          <article id="area-finite-elements" tabindex="-1" aria-labelledby="area-fem-title">
+            <img src="assets/finite-elements.svg" width="140" height="104" alt="">
+            <h3 id="area-fem-title">Finite Element Methods</h3>
+            <p>How can unfitted and polygonal meshes capture a moving interface between materials?</p>
+            <a class="topic-link" href="#finite-elements" aria-label="More about finite element methods">Learn more<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article id="area-learning" tabindex="-1" aria-labelledby="area-learning-title">
+            <img src="assets/learning.svg" width="140" height="104" alt="">
+            <h3 id="area-learning-title">Scientific Machine Learning</h3>
+            <p>How can neural networks, including Transformers, learn between infinite-dimensional data spaces?</p>
+            <a class="topic-link" href="#learning" aria-label="More about scientific machine learning">Learn more<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article id="area-optimization" tabindex="-1" aria-labelledby="area-optimization-title">
+            <img src="assets/optimization.svg" width="140" height="104" alt="">
+            <h3 id="area-optimization-title">Optimization</h3>
+            <p>How can adaptive preconditioners speed up nonlinear PDE solvers as the mesh gets finer?</p>
+            <a class="topic-link" href="#optimization" aria-label="More about optimization">Learn more<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section papers wrap" id="publications">
+      <section class="publication-column" aria-labelledby="papers-heading">
+        <div class="section-title">
+          <h2 id="papers-heading">Selected Publications</h2>
+          <select id="topic-filter" aria-label="Filter papers by research area" hidden>
+            <option value="all">All research areas</option>
+            <option value="finite-elements">Finite element methods</option>
+            <option value="learning">Scientific machine learning</option>
+            <option value="optimization">Optimization</option>
+          </select>
+        </div>
+        <ol class="paper-list" id="paper-list">
+          <li data-topics="learning">
+            <time>2026</time>
+            <div>
+              <a href="https://arxiv.org/abs/2612.13393">A Learning-Automated finite element method for electrical interface problems with an unknown flux jump</a>
+              <p>N. Zhou, X. Zhang, <b>R. Guo</b></p>
+              <cite>Preprint, arXiv:2612.13393</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2026</time>
+            <div>
+              <a href="https://arxiv.org/abs/2610.37101">Operator Barron Regularity for Elliptic Equations and Application to Neural Operator Approximation</a>
+              <p>S. Cao, <b>R. Guo</b>, D. Z. Huang, N. Liu</p>
+              <cite>Preprint, arXiv:2610.37101</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2026</time>
+            <div>
+              <a href="https://doi.org/10.1016/j.cnsns.2026.110206">A CDE operator learning framework for forward kinematics of heterogeneous parallel robots</a>
+              <p>R. Xiang, Y. Ye, X. Wang, H. Liu, M. Li, <b>R. Guo</b></p>
+              <cite>Communications in Nonlinear Science and Numerical Simulation, 161 (Part 3), 110206</cite>
+            </div>
+          </li>
+          <li data-topics="optimization">
+            <time>2026</time>
+            <div>
+              <a href="https://doi.org/10.1137/24M1667245">Transformed Primal-Dual Methods with Variable Preconditioners</a>
+              <p>L. Chen, <b>R. Guo</b>, J. Wei</p>
+              <cite>SIAM Journal on Scientific Computing, 48(5), S386–S413</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2026</time>
+            <div>
+              <a href="https://doi.org/10.1016/j.neunet.2026.109067">Solver-in-the-loop joint operator learning: Fractional Laplace-Beltrami features for interface reconstruction</a>
+              <p>Y. Zheng, H. Wei, S. Cao, <b>R. Guo</b></p>
+              <cite>Neural Networks, 203, 109067</cite> · <a href="https://doi.org/10.1016/j.neunet.2026.109227">Corrigendum</a>
+            </div>
+          </li>
+          <li data-topics="optimization">
+            <time>2026</time>
+            <div>
+              <a href="https://doi.org/10.1016/j.jcp.2026.115103">Variable-preconditioned transformed primal–dual method for generalized Wasserstein gradient flows</a>
+              <p>J. Zeng, D. Zhan, <b>R. Guo</b>, C. Wei</p>
+              <cite>Journal of Computational Physics, 563, 115103</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2026</time>
+            <div>
+              <a href="https://doi.org/10.1016/j.jcp.2026.114771">A Penalty-free H (∇×)-type Immersed FEM for Quasi-Static Electromagnetic Interface Problems with Non-Homogeneous Jumps</a>
+              <p>Y. Wang, J. Wan, Y. Cao, <b>R. Guo</b></p>
+              <cite>Journal of Computational Physics, 555, 114771</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2025</time>
+            <div>
+              <a href="https://arxiv.org/abs/2510.05926">A warm-basis method for bridging learning and iteration: A case study in fluorescence molecular tomography</a>
+              <p><b>R. Guo</b>, J. Jiang, B. Jin, W. Ren, J. Zhang</p>
+              <cite>Preprint, arXiv:2510.05926</cite>
+            </div>
+          </li>
+          <li data-topics="optimization">
+            <time>2025</time>
+            <div>
+              <a href="https://arxiv.org/abs/2510.15351">A Novel Preconditioning Framework for Solving Nonlinear PDEs based on Fenchel-Rockafellar Duality and Transformed Primal-Dual Techniques</a>
+              <p>L. Chen, <b>R. Guo</b>, J. Wei, J. Zou</p>
+              <cite>Preprint, arXiv:2510.15351</cite> · <a href="https://webapps.math.uci.edu/~chenlong/DualTPD.html">Accepted by SIAM Journal on Scientific Computing (2026)</a>
+            </div>
+          </li>
+          <li data-topics="optimization">
+            <time>2025</time>
+            <div>
+              <a href="https://arxiv.org/abs/2506.03671v1">Inexact Projected Preconditioned Gradient Methods with Variable Metrics: General Convergence Theory via Lyapunov Approach</a>
+              <p><b>R. Guo</b>, J. Zou</p>
+              <cite>Preprint, arXiv:2506.03671</cite> · <a href="https://arxiv.org/abs/2506.03671v2">Extended version (2026)</a>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2025</time>
+            <div>
+              <a href="https://doi.org/10.1142/S0218202525500289">The VEM for time-harmonic Maxwell equations in inhomogeneous media with Lipschitz interface</a>
+              <p>C. Chen, <b>R. Guo</b>, H. Wei</p>
+              <cite>Mathematical Models and Methods in Applied Sciences, 35(8), 1717–1761</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2024</time>
+            <div>
+              <a href="https://arxiv.org/abs/2501.04021">Virtual element methods based on boundary triangulation: fitted and unfitted meshes</a>
+              <p><b>R. Guo</b></p>
+              <cite>Preprint, arXiv:2501.04021</cite>
+            </div>
+          </li>
+          <li data-topics="optimization">
+            <time>2024</time>
+            <div>
+              <a href="https://scholar.google.com/citations?user=eY4X2UYAAAAJ&amp;hl=en&amp;pagesize=100#:~:text=Transformed%20Primal-Dual%20Methods%20for%20Nonlinear%20Partial%20Differential%20Equations">Transformed Primal-Dual Methods for Nonlinear Partial Differential Equations</a>
+              <p>J. Wei, L. Chen, <b>R. Guo</b></p>
+              <cite>Joint Mathematics Meetings (JMM), conference presentation</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2023</time>
+            <div>
+              <a href="https://doi.org/10.1137/22M1505360">A family of immersed finite element spaces and applications to three-dimensional H(curl) interface problems</a>
+              <p>L. Chen, <b>R. Guo</b>, J. Zou</p>
+              <cite>SIAM Journal on Scientific Computing, 45(6), A3121–A3149</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2023</time>
+            <div>
+              <a href="https://arxiv.org/abs/2209.14977">Transformer meets boundary value inverse problems</a>
+              <p><b>R. Guo</b>, S. Cao, L. Chen</p>
+              <cite>International Conference on Learning Representations (ICLR)</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2023</time>
+            <div>
+              <a href="https://doi.org/10.1142/S0218202523500112">Immersed virtual element methods for electromagnetic interface problems in three dimensions</a>
+              <p>S. Cao, L. Chen, <b>R. Guo</b></p>
+              <cite>Mathematical Models and Methods in Applied Sciences, 33(3), 455–503</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2022</time>
+            <div>
+              <a href="https://doi.org/10.1007/s10915-022-01949-x">Immersed virtual element methods for elliptic interface problems in two dimensions</a>
+              <p>S. Cao, L. Chen, <b>R. Guo</b>, F. Lin</p>
+              <cite>Journal of Scientific Computing, 93(1), 12</cite>
+            </div>
+          </li>
+          <li data-topics="learning">
+            <time>2021</time>
+            <div>
+              <a href="https://doi.org/10.1137/20M1367350">Construct deep neural networks based on direct sampling methods for solving electrical impedance tomography</a>
+              <p><b>R. Guo</b>, J. Jiang</p>
+              <cite>SIAM Journal on Scientific Computing, 43(3), B678–B711</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements optimization">
+            <time>2020</time>
+            <div>
+              <a href="https://doi.org/10.1016/j.jcp.2019.109123">Recovering elastic inclusions by shape optimization methods with immersed finite elements</a>
+              <p><b>R. Guo</b>, T. Lin, Y. Lin</p>
+              <cite>Journal of Computational Physics, 404, 109123</cite>
+            </div>
+          </li>
+          <li data-topics="finite-elements">
+            <time>2019</time>
+            <div>
+              <a href="https://doi.org/10.1137/18M121318X">A Higher Degree Immersed Finite Element Method Based on a Cauchy Extension for Elliptic Interface Problems</a>
+              <p><b>R. Guo</b>, T. Lin</p>
+              <cite>SIAM Journal on Numerical Analysis, 57(4), 1545–1573</cite>
+            </div>
+          </li>
+        </ol>
+        <div class="paper-controls">
+          <button type="button" class="text-link" id="show-papers" aria-expanded="false" aria-controls="paper-list" hidden>
+            <span>Show more papers</span>
+            <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>
+          </button>
+          <div class="paper-profiles">
+            <a class="text-link" href="https://scholar.google.com/citations?user=eY4X2UYAAAAJ&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="text-link" href="https://orcid.org/0000-0002-8558-1574">ORCID profile <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <span class="sr-only" role="status" id="paper-status"></span>
+      </section>
+
+      <div class="funding">
+        <section id="grants" aria-labelledby="grants-heading">
+          <h2 id="grants-heading">Grants</h2>
+          <ol>
+            <li>
+              <div class="funding-entry">
+                <h3>Theory of Immersed Virtual Element Methods and Their Application to <i>H</i>(curl) Interface Problems</h3>
+                <span class="grant-period"><time>2026</time>–present</span>
+                <p><abbr title="National Natural Science Foundation of China">NSFC</abbr> General Program</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>Neural Operator Learning: From Methods and Theory to Applications</h3>
+                <span class="grant-period"><time>2026</time>–<time>2031</time></span>
+                <p>Ministry of Science and Technology · National Key R&amp;D Program of China · Young Scientists Project (subtask)</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>Efficient Numerical Algorithms for Interface Problems and Related Inverse Problems</h3>
+                <span class="grant-period"><time>2025</time>–present</span>
+                <p><abbr title="National Natural Science Foundation of China">NSFC</abbr> Outstanding Young Scientists Program (Overseas)</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>NeuralOperator-based Surrogate models and inversion for PDEs</h3>
+                <span class="grant-period"><time>2025</time>–<time>2028</time></span>
+                <p>Huawei-Sponsored Research Project</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>Channel Reconstruction Using Operator Learning</h3>
+                <span class="grant-period"><time>2025</time>–<time>2026</time></span>
+                <p>Huawei-Sponsored Research Project</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>Theory and Applications of Structure-Conforming Deep Operator Learning</h3>
+                <span class="grant-period"><time datetime="2023-06">June 2023</time> – <time datetime="2026-05">May 2026</time></span>
+                <p class="grant-details">
+                  <span><abbr title="National Science Foundation">NSF</abbr> Grant (PI)</span>
+                  <span class="grant-number">DMS-2309777</span>
+                </p>
+              </div>
+            </li>
+          </ol>
+        </section>
+        <section id="awards" aria-labelledby="awards-heading" hidden>
+          <h2 id="awards-heading">Awards</h2>
+          <ol reversed>
+            <li>
+              <div class="funding-entry">
+                <h3>C. B. Ling Memorial Scholarship</h3>
+                <time>2017</time>
+                <p>Virginia Tech</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>Lee R. Steeneck and Regina Aultice Steeneck Graduate Fellowship</h3>
+                <time>2018</time>
+                <p>Virginia Tech</p>
+              </div>
+            </li>
+            <li>
+              <div class="funding-entry">
+                <h3>SIAM Student Travel Award</h3>
+                <time>2018</time>
+                <p>2019 SIAM Conference on Computational Science and Engineering</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+      </div>
+    </div>
+
+    <section id="teaching" class="section teaching" aria-labelledby="courses-heading">
+      <div class="wrap narrow course-list">
+        <h2 id="courses-heading">Teaching</h2>
+        <div>
+          <h3>Sichuan University</h3>
+          <ul>
+            <li><b>Fall 2026</b> Advanced numerical analysis</li>
+            <li><b>Spring 2026</b> Numerical programming and machine learning</li>
+            <li><b>Fall 2025</b> Advanced numerical analysis</li>
+            <li><b>Spring 2025</b> Numerical programming and machine learning</li>
+            <li><b>Fall 2024</b> Advanced numerical analysis</li>
+          </ul>
+          <details>
+            <summary class="text-link">
+              <span>See earlier courses</span>
+              <span>Hide earlier courses</span>
+              <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>
+            </summary>
+            <h3>University of California, Irvine</h3>
+            <ul>
+              <li><b>Math 130B</b> Probability II <span>Winter 2022</span></li>
+              <li><b>Math 105A</b> Numerical Analysis I <span>Fall 2021</span></li>
+              <li><b>Math 9</b> Introduction to Programming for Numerical Analysis <span>Winter and Spring 2021</span></li>
+              <li><b>Math 13</b> Introduction to Abstract Mathematics <span>Winter 2021</span></li>
+              <li><b>Math 3A</b> Introduction to Linear Algebra <span>Fall 2020</span></li>
+            </ul>
+            <h3>The Ohio State University</h3>
+            <ul>
+              <li><b>Math 2173</b> Engineering Mathematics B <span>Spring 2020</span></li>
+              <li><b>Math 1151</b> Calculus I <span>Fall 2019</span></li>
+            </ul>
+            <h3>Virginia Tech</h3>
+            <ul>
+              <li><b>Math 2214</b> Introduction to Differential Equations <span>Spring 2018 and 2019</span></li>
+              <li><b>Math 1226</b> Calculus II <span>Spring 2017 and Fall 2018</span></li>
+              <li><b>Math 1225</b> Calculus I <span>Fall 2015, Spring and Fall 2016, Fall 2017</span></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="wrap narrow bio">
+        <h2 id="about-heading">About Me</h2>
+        <div>
+          <p>I’m Ruchi Guo (<span lang="zh-Hans">郭汝驰</span>), a computational mathematician at Sichuan University in Chengdu. I study how interfaces between materials affect the solutions of partial differential equations and how we can use measurements to find those interfaces.</p>
+          <p>I received my B.Sc. in mathematics from Sichuan University in 2014, followed by an M.S. in 2017 and a Ph.D. in 2019, both in mathematics at Virginia Tech.</p>
+          <p>Before returning to Sichuan University, I was a Zassenhaus Assistant Professor at The Ohio State University, a Visiting Assistant Professor at the University of California, Irvine, and a Research Assistant Professor at The Chinese University of Hong Kong.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap narrow contact-content">
+      <div>
+        <h2>Contact</h2>
+        <p>Ruchi Guo · School of Mathematics<br>Sichuan University, Chengdu, China</p>
+      </div>
+      <div class="email">
+        <a href="mailto:ruchiguo@scu.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>ruchiguo@scu.edu.cn</a>
+        <button type="button" aria-label="Copy email address" title="Copy email address" id="copy-email" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+        </button>
+        <span role="status" id="copy-status"></span>
+      </div>
+    </div>
+    <div class="wrap narrow credits">
+      <span>© Ruchi Guo</span>
+      <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- The research links also work as ordinary anchors without JavaScript. -->
+  <div class="topic-notes">
+    <article id="finite-elements" data-wide>
+      <h2>Finite Element Methods</h2>
+      <p>When an interface cuts through a grid, I can adapt the basis functions, the cells, or both.</p>
+      <div class="mesh-comparison">
+        <section>
+          <h3>Unfitted meshes</h3>
+          <figure>
+            <div class="mesh-plots">
+              <a href="assets/unfitted-duck.png" target="_blank" rel="noopener" aria-label="Enlarge the duck and its unfitted mesh in a new tab">
+                <img src="assets/unfitted-duck.png" width="2000" height="900" loading="lazy" alt="A smooth blue duck on the left and the same duck on the right surrounded by transparent cubes where its surface crosses a Cartesian grid.">
+              </a>
+            </div>
+            <figcaption>Only the grid cells cut by the duck’s surface are shown.</figcaption>
+          </figure>
+          <p>I use <strong>immersed finite elements</strong> to keep the grid fixed as the interface moves. The basis functions in each cut cell account for jumps across the interface, such as a change in temperature gradient where two materials meet.</p>
+          <small class="plot-credit">
+            Inspired by <a href="https://arxiv.org/pdf/2004.08984#page=19" target="_blank" rel="noopener" title="Open the duck example on page 19 of the paper in a new tab">Guo &amp; Zhang, Example&nbsp;4</a> ·
+            <a href="assets/codes/plot_duck.py" target="_blank" rel="noopener" title="Python script for generating both views of the duck">Plot code (.py)</a>
+          </small>
+        </section>
+        <section>
+          <h3>Polygonal meshes</h3>
+          <figure>
+            <div class="mesh-plots">
+              <a href="assets/polygonal-duck.png" target="_blank" rel="noopener" aria-label="Enlarge the duck’s 2D polygonal mesh in a new tab">
+                <img src="assets/polygonal-duck.png" width="1100" height="990" loading="lazy" alt="A center section of the duck with green interior squares and orange polygons following the bill, head, and body.">
+              </a>
+              <a href="assets/polyhedral-duck.png" target="_blank" rel="noopener" aria-label="Enlarge the duck’s 3D mesh cutaway in a new tab">
+                <img src="assets/polyhedral-duck.png" width="1100" height="990" loading="lazy" alt="A blue 3D duck with a triangulated surface. A cut through the near wing exposes green square faces and orange polygonal faces along the boundary.">
+              </a>
+            </div>
+            <figcaption>Orange polygons trace the edge of each cross-section.</figcaption>
+          </figure>
+          <p>I can also split cut cells into polygons in 2D or polyhedra in 3D. The <strong>virtual element method</strong> uses polynomial projections to compute each cell’s contribution without explicit formulas for all its basis functions.</p>
+          <small class="plot-credit">
+            <a href="assets/codes/plot_polygonal_duck.py" target="_blank" rel="noopener" title="Generate the 2D section and 3D cutaway">Plot code (.py)</a> ·
+            Requires the <a href="assets/codes/plot_duck.py" target="_blank" rel="noopener" title="Save plot_duck.py beside plot_polygonal_duck.py">shared duck model (.py)</a>
+          </small>
+        </section>
+      </div>
+      <details class="mesh-demo" hidden>
+        <summary>Compare a moving interface<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+        <div class="mesh-diagrams">
+          <div>Unfitted grid<svg viewBox="-3 -3 342 174" role="img" aria-label="A smooth material interface passes through a fixed grid of squares."></svg></div>
+          <div>Polygonal cells<svg viewBox="-3 -3 342 174" role="img" aria-label="Straight edges join the points where the interface crosses the grid, forming new polygons."></svg></div>
+        </div>
+        <label>Move the interface <input type="range" min="-22" max="22" value="0"></label>
+        <p>Both views start with the same grid. The unfitted grid keeps its squares. In the polygonal mesh, the blue dots mark vertices where the interface crosses a grid line.</p>
+      </details>
+      <p class="mesh-paper">We combine these ideas in our <a href="https://arxiv.org/abs/2202.09987">immersed virtual element method for Maxwell’s equations</a>.</p>
+    </article>
+    <article id="learning" data-wide>
+      <div class="learning-heading">
+        <h2>Scientific Machine Learning</h2>
+        <div class="learning-options">
+          <div class="learning-tabs" role="tablist" aria-label="Scientific machine learning topics" hidden></div>
+        </div>
+      </div>
+      <section class="learning-panel" id="inverse">
+        <h3>Inverse problems</h3>
+        <div class="mesh-comparison imaging">
+          <section data-comparison>
+            <h4>Electrical impedance tomography (EIT)</h4>
+            <figure class="setup-figure">
+              <a href="assets/imaging/eit-setup.webp" target="_blank" rel="noopener">
+                <img src="assets/imaging/eit-setup.webp" width="1772" height="821" loading="lazy" alt="Electrodes apply current and measure voltage around a cylinder. A finite element model relates the measurements to the conductivity inside.">
+              </a>
+              <figcaption>
+                <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2022.1019531/full#F1" target="_blank" rel="noopener">Zhang et al. (2022), Fig. 1</a> ·
+                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+              </figcaption>
+            </figure>
+            <p>Electrodes apply currents and record voltages. We compare the voltages with a uniform reference and solve Laplace’s equation to extend the differences inward. In <strong>deep direct sampling</strong>, a neural network uses these fields to locate changes in conductivity.</p>
+            <figure>
+              <div class="image-pair">
+                <a href="assets/imaging/eit-target.png" target="_blank" rel="noopener">
+                  <img src="assets/imaging/eit-target.png" alt="Three red regions of different conductivity inside a blue square." width="684" height="684" loading="lazy">
+                  <span>Target</span>
+                </a>
+                <a href="assets/imaging/eit-twenty.png" target="_blank" rel="noopener" data-panel="eit-{value}" data-description="Reconstructed conductivity inclusions">
+                  <img src="assets/imaging/eit-twenty.png" alt="Reconstructed inclusions from 20 current–voltage pairs with no added noise." width="684" height="684" loading="lazy">
+                  <span>Reconstruction</span>
+                </a>
+              </div>
+              <figcaption>
+                <label class="plot-setting" hidden>Measurements
+                  <select aria-label="EIT measurement pairs and noise">
+                    <option value="one">1 pair, no added noise</option>
+                    <option value="ten">10 pairs, no added noise</option>
+                    <option value="twenty" selected>20 pairs, no added noise</option>
+                    <option value="noise10">20 pairs, 10% noise</option>
+                    <option value="noise20">20 pairs, 20% noise</option>
+                  </select>
+                </label>
+                <noscript>20 current–voltage pairs with no added noise.</noscript>
+              </figcaption>
+            </figure>
+            <small class="plot-credit">
+              <a href="https://arxiv.org/pdf/2009.08024#page=8" target="_blank" rel="noopener">Guo &amp; Jiang (2021)</a> ·
+              <a href="assets/network.png" target="_blank" rel="noopener">CNN architecture</a>
+            </small>
+          </section>
+          <section data-comparison>
+            <h4>Fluorescence molecular tomography (FMT)</h4>
+            <figure class="setup-figure">
+              <a href="assets/imaging/fmt-scanner.png" target="_blank" rel="noopener">
+                <img src="assets/imaging/fmt-scanner.png" width="1504" height="760" loading="lazy" alt="A laser scans the sample from below and a camera above collects fluorescence. The model places light sources below a slab and detectors on top.">
+              </a>
+              <figcaption>
+                <a href="https://arxiv.org/pdf/2510.05926#page=2" target="_blank" rel="noopener">Guo et al. (2025), Fig. 1</a>
+              </figcaption>
+            </figure>
+            <p>A laser scans the sample from below. A camera above records the emitted light. An Attention U-Net estimates the target’s shape and depth. Our <strong>warm-basis method</strong> (WB-IPM) keeps this estimate as a basis vector while a solver refines the reconstruction.</p>
+            <figure>
+              <div class="image-pair">
+                <a href="assets/imaging/fmt-target.png" target="_blank" rel="noopener">
+                  <img src="assets/imaging/fmt-target.png" alt="Two joined fluorescent lobes inside the mesh of a silicone slab." width="612" height="426" loading="lazy">
+                  <span>Phantom target</span>
+                </a>
+                <a href="assets/imaging/fmt-wbipm.png" target="_blank" rel="noopener" data-panel="fmt-{value}" data-description="Reconstructed fluorescent target">
+                  <img src="assets/imaging/fmt-wbipm.png" alt="WB-IPM reconstruction of the fluorescent target in the slab." width="612" height="426" loading="lazy">
+                  <span>3D reconstruction</span>
+                </a>
+              </div>
+              <figcaption>
+                <label class="plot-setting" hidden>Method
+                  <select aria-label="FMT reconstruction method">
+                    <option value="wbipm">WB-IPM · network + solver</option>
+                    <option value="unet">Attention U-Net · network</option>
+                    <option value="fhybr">fHybr · iterative solver</option>
+                  </select>
+                </label>
+                <noscript>Warm-basis iterative projection (WB-IPM).</noscript>
+              </figcaption>
+            </figure>
+            <small class="plot-credit">
+              <a href="https://arxiv.org/pdf/2510.05926#page=19" target="_blank" rel="noopener">Guo et al., Fig. 13</a> ·
+              <a href="assets/imaging/fmt-network.png" target="_blank" rel="noopener">Attention U-Net architecture</a>
+            </small>
+          </section>
+        </div>
+      </section>
+      <section class="learning-panel" id="transformer">
+        <h3>Transformer</h3>
+        <div class="transformer-method">
+          <div>
+            <h4>Mesh-normalized attention</h4>
+            <p>Our <strong>U-Integral Transformer</strong> (UIT) recovers sharp changes in conductivity from smooth electrical fields.</p>
+          </div>
+          <figure>
+            <a href="assets/imaging/uit-attention.png" target="_blank" rel="noopener">
+              <img src="assets/imaging/uit-attention.png" width="2334" height="582" loading="lazy" alt="One attention head. Three convolution branches form queries Q, keys K and values V. Normalized queries and keys feed attention, whose output combines with a residual path from V.">
+            </a>
+            <figcaption>Dot products of normalized queries&nbsp;(<var>Q</var>) and keys&nbsp;(<var>K</var>) determine how much each value&nbsp;(<var>V</var>) contributes. The weighted sum, scaled by the area of a grid cell, approximates an integral over the domain.</figcaption>
+          </figure>
+        </div>
+        <figure class="feature-example" data-comparison>
+          <div class="example-heading">
+            <h4>Frequency bootstrapping</h4>
+            <label class="plot-setting" hidden>Model
+              <select aria-label="Compare models for the same EIT example">
+                <option value="uit">U-Integral Transformer</option>
+                <option value="unet">U-Net</option>
+              </select>
+            </label>
+          </div>
+          <div class="feature-flow">
+            <div class="feature-group">
+              <a href="assets/imaging/field-1.png" target="_blank" rel="noopener"><img src="assets/imaging/field-1.png" loading="lazy" alt="First harmonic field with smooth horizontal contours."></a>
+              <a href="assets/imaging/field-2.png" target="_blank" rel="noopener"><img src="assets/imaging/field-2.png" loading="lazy" alt="Second harmonic field with curved contours."></a>
+              <a href="assets/imaging/field-3.png" target="_blank" rel="noopener"><img src="assets/imaging/field-3.png" loading="lazy" alt="Third harmonic field with diagonal contours."></a>
+              <span>Smooth harmonic inputs</span>
+            </div>
+            <div class="feature-group">
+              <a href="assets/imaging/uit-feature-1.png" target="_blank" rel="noopener" data-panel="{value}-feature-1" data-description="First selected feature on the 32 by 32 grid"><img src="assets/imaging/uit-feature-1.png" loading="lazy" alt="First selected UIT feature on the 32 by 32 grid."></a>
+              <a href="assets/imaging/uit-feature-2.png" target="_blank" rel="noopener" data-panel="{value}-feature-2" data-description="Second selected feature on the 32 by 32 grid"><img src="assets/imaging/uit-feature-2.png" loading="lazy" alt="Second selected UIT feature on the 32 by 32 grid."></a>
+              <span>Features (32 × 32)</span>
+            </div>
+            <div class="feature-group">
+              <a href="assets/imaging/uit-output.png" target="_blank" rel="noopener" data-panel="{value}-output" data-description="Three-channel EIT prediction"><img src="assets/imaging/uit-output.png" loading="lazy" alt="Three-channel UIT prediction of the inclusions."></a>
+              <span>Prediction</span>
+            </div>
+            <div class="feature-group">
+              <a href="assets/imaging/target.png" target="_blank" rel="noopener"><img src="assets/imaging/target.png" loading="lazy" alt="True inclusion shapes at the upper left and lower right of the sample."></a>
+              <span>Target</span>
+            </div>
+          </div>
+          <figcaption aria-live="polite">
+            <span data-caption="uit">UIT’s attention can generate higher spatial frequencies from smooth inputs. Here they appear as localized peaks.</span>
+            <span data-caption="unet" hidden>With the same inputs, these two U-Net channels show broader, smoother features than the UIT example.</span>
+          </figcaption>
+        </figure>
+        <small class="plot-credit">
+          Guo, Cao &amp; Chen · ICLR 2023 ·
+          <a href="https://arxiv.org/pdf/2209.14977#page=7" target="_blank" rel="noopener">Theorem 2</a> ·
+          <a href="https://arxiv.org/pdf/2209.14977#page=22" target="_blank" rel="noopener">Figs. 5–6</a> ·
+          <a href="https://arxiv.org/pdf/2209.14977#page=23" target="_blank" rel="noopener">Fig. 7</a> ·
+          <a href="https://arxiv.org/pdf/2209.14977#page=29" target="_blank" rel="noopener">Figs. 9–10</a> ·
+          <a href="https://github.com/scaomath/eit-transformer" target="_blank" rel="noopener">Code</a>
+        </small>
+      </section>
+    </article>
+    <article id="optimization" data-wide>
+      <div class="tpd-heading">
+        <h2>Optimization</h2>
+      </div>
+      <section class="tpd-flow">
+        <div>
+          <h3>Saddle-point optimization</h3>
+          <p>To minimize <var>f</var>(<var>u</var>) subject to <var>Bu</var>&nbsp;=&nbsp;<var>g</var>, we introduce a Lagrange multiplier&nbsp;<var>p</var>.</p>
+          <div class="tpd-equation">
+            <math display="block" aria-label="Minimize over u in V the maximum over p in Q of the Lagrangian L of u and p">
+              <munder><mo>min</mo><mrow><mi>u</mi><mo>∈</mo><mi>V</mi></mrow></munder>
+              <mspace width=".35em"></mspace>
+              <munder><mo>max</mo><mrow><mi>p</mi><mo>∈</mo><mi>Q</mi></mrow></munder>
+              <mspace width=".35em"></mspace>
+              <mi>ℒ</mi><mrow><mo>(</mo><mi>u</mi><mo>,</mo><mi>p</mi><mo>)</mo></mrow>
+            </math>
+            <math display="block" aria-label="L of u and p equals f of u plus the inner product of B u minus g with p">
+              <mi>ℒ</mi><mo>(</mo><mi>u</mi><mo>,</mo><mi>p</mi><mo>)</mo><mo>=</mo>
+              <mi>f</mi><mo>(</mo><mi>u</mi><mo>)</mo><mo>+</mo>
+              <mo>⟨</mo><mi>B</mi><mi>u</mi><mo>−</mo><mi>g</mi><mo>,</mo><mi>p</mi><mo>⟩</mo>
+            </math>
+          </div>
+          <p>The <strong>transformed primal–dual (TPD) flow</strong> preserves the optimality conditions of the original problem.</p>
+          <div class="tpd-optimality">
+            <math aria-label="The gradient of f at u star plus B transpose times p star equals zero">
+              <mo>∇</mo><mi>f</mi><mo>(</mo><msup><mi>u</mi><mo>∗</mo></msup><mo>)</mo><mo>+</mo>
+              <msup><mi>B</mi><mo>⊤</mo></msup><msup><mi>p</mi><mo>∗</mo></msup><mo>=</mo><mn>0</mn><mo>,</mo>
+            </math>
+            <math aria-label="B times u star equals g">
+              <mi>B</mi><msup><mi>u</mi><mo>∗</mo></msup><mo>=</mo><mi>g</mi><mo>.</mo>
+            </math>
+          </div>
+        </div>
+        <figure class="tpd-movie">
+          <figcaption><span>Standard flow</span><span>Transformed flow</span></figcaption>
+          <a href="assets/optimization/primal-dual.gif" target="_blank" rel="noopener" aria-label="Open the full-size primal–dual flow animation">
+            <img src="assets/optimization/primal-dual.png" width="1408" height="756" loading="lazy" alt="On the left, red iterates spiral inward on the saddle surface. On the right, green iterates take a more direct path to the same saddle point.">
+          </a>
+          <div class="tpd-controls">
+            <button type="button" hidden>Play animation</button>
+            <a href="assets/optimization/primal-dual.gif" target="_blank" rel="noopener">
+              Open GIF <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+        </figure>
+      </section>
+      <section class="tpd-results">
+        <h3>Variable preconditioning for nonlinear PDEs</h3>
+        <p>Our TPDv method adapts two preconditioners as the solution changes. One scales the field update. The other uses an approximation of the Schur complement to scale the multiplier update.</p>
+        <div class="tpd-charts">
+          <figure>
+            <figcaption><strong>Darcy–Forchheimer flow</strong>TPDv iterations on the coarsest and finest meshes</figcaption>
+            <dl style="--max: 91">
+              <div style="--value: 86"><dt>49,404 unknowns</dt><dd>86</dd></div>
+              <div style="--value: 91"><dt>3,147,777 unknowns</dt><dd>91</dd></div>
+            </dl>
+          </figure>
+          <figure>
+            <figcaption><strong>Ferromagnetism</strong>CPU time for 3,596,672 unknowns</figcaption>
+            <dl style="--max: 10078">
+              <div style="--value: 10078" class="baseline"><dt>Projected gradient</dt><dd>10,078 s</dd></div>
+              <div style="--value: 2524"><dt>TPD</dt><dd>2,524 s</dd></div>
+            </dl>
+          </figure>
+        </div>
+        <small class="plot-credit">
+          R. Guo · <a href="assets/TPD.pdf" target="_blank" rel="noopener">TPDv slides (PDF)</a> ·
+          <a href="assets/TPD.pdf#page=3" target="_blank" rel="noopener">Saddle point, p. 3</a> ·
+          <a href="assets/TPD.pdf#page=18" target="_blank" rel="noopener">Animation, p. 18</a> ·
+          <a href="assets/TPD.pdf#page=36" target="_blank" rel="noopener">Porous flow, p. 36</a> ·
+          <a href="assets/TPD.pdf#page=48" target="_blank" rel="noopener">Ferromagnetism, p. 48</a>
+        </small>
+      </section>
+      <details class="tpd-more">
+        <summary>Shape optimization for inverse imaging<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+        <p>We adjust an estimated interface until the predicted measurements agree with the observations.</p>
+        <figure>
+          <img src="assets/reconstruction.png" width="826" height="447" alt="Successive blue interface estimates converge to the red target shapes in two numerical experiments.">
+          <figcaption>Shape optimization for electrical impedance tomography (top) and elastography (bottom). The blue curve approaches the target interface in red.</figcaption>
+        </figure>
+      </details>
+    </article>
+  </div>
+  <dialog>
+    <div class="dialog-body">
+      <form method="dialog"><button aria-label="Close research details" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+      <div id="detail-content"></div>
+      <a href="#publications" class="text-link">Related publications <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>

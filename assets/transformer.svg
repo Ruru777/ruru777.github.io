@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 104" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#67afd8" stroke-width="1.8">
+    <path d="M12 18H28M12 52H28M12 86H28M111 18H128M111 52H128M111 86H128"/>
+    <path d="M14 18C49 18 88 86 126 86M14 86C49 86 88 18 126 18M12 52H128"/>
+  </g>
+  <g transform="translate(33 12) skewY(-12)" stroke="#2478b6" stroke-width="1.5">
+    <rect x="0" y="16" width="62" height="68" rx="5" fill="#c2f3f6"/>
+    <rect x="6" y="11" width="62" height="68" rx="5" fill="#75cafa"/>
+    <rect x="12" y="6" width="62" height="68" rx="5" fill="#e5f6ff"/>
+    <g stroke="none" fill="#b9e1f9">
+      <path d="M16 10H70V70H16Z"/>
+      <path d="M16 10H29.5V25H16ZM43 25H56.5V40H43ZM56.5 55H70V70H56.5Z" fill="#0c65bc"/>
+      <path d="M29.5 40H43V55H29.5ZM56.5 10H70V25H56.5ZM16 55H29.5V70H16Z" fill="#18bbca"/>
+      <path d="M29.5 25H43V40H29.5ZM56.5 40H70V55H56.5ZM43 55H56.5V70H43Z" fill="#5faeea"/>
+      <path d="M16 40H29.5V55H16ZM43 10H56.5V25H43Z" fill="#ff9062"/>
+      <path d="M29.5 10V70M43 10V70M56.5 10V70M16 25H70M16 40H70M16 55H70" stroke="white" stroke-width="1.8"/>
+    </g>
+  </g>
+  <g stroke="white" stroke-width="1.6" fill="#117ccb">
+    <circle cx="10" cy="18" r="6"/><circle cx="10" cy="52" r="6"/><circle cx="10" cy="86" r="6"/>
+    <circle cx="130" cy="18" r="6"/><circle cx="130" cy="52" r="6" fill="#ff8052"/><circle cx="130" cy="86" r="6"/>
+  </g>
+</svg>
